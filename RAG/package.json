@@ -1,0 +1,10 @@
+{
+  "name": "novaretail-rag",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "index:local": "node scripts/index-local-csv.js",
+    "chat": "node src/chat/chat-cli.js"
+  }
+}

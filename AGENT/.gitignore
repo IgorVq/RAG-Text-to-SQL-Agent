@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/index.json
+data/chunks.json
+data/schema.json
+*.log
+.DS_Store
